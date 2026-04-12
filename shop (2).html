@@ -1,0 +1,136 @@
+<!-- shop.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="shop.css">
+</head>
+<body>
+    <header class="top-banner">
+        <nav class="main-nav">
+            <div class="nav-left">
+                <img id="shopLogo" src="https://via.placeholder.com/40" alt="Shop Logo" class="shop-logo">
+                <span id="shopBrand" class="shop-brand-name">My Store</span>
+            </div>
+            <div class="nav-center">
+                <div class="search-container">
+                    <input type="text" id="searchInput" class="search-input" placeholder="Search products, brands and more">
+                    <button id="searchButton" class="search-button"><span class="material-icons">search</span></button>
+                </div>
+            </div>
+            <div class="nav-right">
+                <a href="#" id="notificationsButton" class="nav-button">
+                    <span class="material-icons">email</span>
+                    <span class="nav-button-text">Notifications</span>
+                    <span class="nav-tooltip">Sign in to continue</span>
+                </a>
+                <a href="#" id="cartButton" class="nav-button">
+                    <span class="material-icons">shopping_cart</span>
+                    <span class="nav-button-text">Cart</span>
+                    <span class="nav-tooltip">Sign in to continue</span>
+                </a>
+                <a href="#" id="signInHeaderButton" class="nav-button sign-in">
+                    <span class="material-icons">login</span>
+                    <span class="nav-button-text">Sign In</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="shop-body-container">
+        <aside class="left-banner">
+            <div class="ad-placeholder"><span>Ad Placeholder</span></div>
+        </aside>
+        <main class="shop-main">
+            <section id="recommended-products-section" class="feature-belt" style="display: none;">
+                <h2>Recommended for You</h2>
+                <div id="recommended-belt-container" class="belt-container"></div>
+            </section>
+            <section class="feature-belt">
+                <h2>Featured Products</h2>
+                <div id="product-belt-container" class="belt-container"></div>
+            </section>
+            <section class="categories-section">
+                <h2>Shop by Category</h2>
+                <div id="category-grid" class="category-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Auth Modal -->
+    <div id="authModal" class="modal-overlay hidden">
+        <div class="modal-container">
+            <button id="closeModalButton" class="modal-close-button">&times;</button>
+            <div id="modal-content-container"></div>
+        </div>
+    </div>
+
+    <!-- AI Chat Window -->
+    <div id="chat-window" class="chat-window hidden">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-avatar"><span class="material-icons">smart_toy</span></div>
+                <div>
+                    <div class="chat-title">AI Assistant</div>
+                    <div class="chat-status"><span class="status-dot"></span><span>Llama 3.3 · Groq</span></div>
+                </div>
+            </div>
+            <div class="chat-header-actions">
+                <button id="closeChatButton" class="chat-icon-btn" title="Close">
+                    <span class="material-icons">close</span>
+                </button>
+            </div>
+        </div>
+        <div id="chat-no-key" class="chat-no-key" style="display:none">
+            <span class="material-icons" style="font-size:2rem;color:#febd69">key_off</span>
+            <p>No API key found. Please go back to the <a href="index.html">setup page</a> and enter your Groq key.</p>
+        </div>
+        <div id="chat-generating" class="chat-generating" style="display:none">
+            <div class="gen-spinner"></div>
+            <p id="chat-gen-text">Setting up your AI assistant…</p>
+        </div>
+        <div id="chat-messages" class="chat-messages" style="display:none"></div>
+        <div id="chat-input-area" class="chat-input-area" style="display:none">
+            <textarea id="chatInput" class="chat-input" placeholder="Ask me anything…" rows="1"></textarea>
+            <button id="sendChatButton" class="chat-send-btn"><span class="material-icons">send</span></button>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>Get to Know Us</h3>
+                <ul><li><a href="#">About Us</a></li><li><a href="#">Careers</a></li><li><a href="#">Press Releases</a></li></ul>
+            </div>
+            <div class="footer-column">
+                <h3>Make Money with Us</h3>
+                <ul><li><a href="#">Sell on our platform</a></li><li><a href="#">Become an Affiliate</a></li></ul>
+            </div>
+            <div class="footer-column">
+                <h3>Let Us Help You</h3>
+                <ul><li><a href="#">Your Account</a></li><li><a href="#">Returns &amp; Replacements</a></li></ul>
+            </div>
+            <div class="footer-column">
+                <h3>Connect with Us</h3>
+                <p class="motto">"Your satisfaction, our guarantee."</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2025 My Store Inc.</span>
+            <ul><li><a href="terms.txt" target="_blank">Terms of Service</a></li><li><a href="#">Privacy Notice</a></li></ul>
+        </div>
+    </footer>
+
+    <div id="support-fab" class="support-fab" title="AI Shopping Assistant">
+        <span class="material-icons">support_agent</span>
+    </div>
+
+    <!-- Firebase scripts removed -->
+    <script src="shared-memory.js"></script>
+    <script src="products.js"></script>
+    <script src="shop.js"></script>
+</body>
+</html>

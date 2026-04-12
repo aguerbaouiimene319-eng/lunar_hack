@@ -1,0 +1,172 @@
+<!-- employee.html — Internal employee portal -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Portal</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="employee.css">
+</head>
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-logo-wrap">
+                <img id="empLogo" src="https://via.placeholder.com/36" alt="Logo" class="sidebar-logo">
+            </div>
+            <div>
+                <div id="empBrand" class="sidebar-brand-name">My Store</div>
+                <div class="sidebar-role">Employee Portal</div>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+            <button class="sidebar-nav-btn active" data-panel="dashboard">
+                <span class="material-icons">dashboard</span>
+                <span>Dashboard</span>
+            </button>
+            <button class="sidebar-nav-btn" data-panel="products">
+                <span class="material-icons">inventory_2</span>
+                <span>Products</span>
+            </button>
+            <button class="sidebar-nav-btn" data-panel="analytics">
+                <span class="material-icons">bar_chart</span>
+                <span>Analytics</span>
+            </button>
+            <button class="sidebar-nav-btn" data-panel="requests">
+                <span class="material-icons">feedback</span>
+                <span>Customer Requests</span>
+            </button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="shop.html" class="sidebar-link">
+                <span class="material-icons">storefront</span>
+                <span>Go to Store</span>
+            </a>
+        </div>
+    </aside>
+
+    <!-- Main content -->
+    <main class="emp-main">
+
+        <!-- Top bar -->
+        <div class="emp-topbar">
+            <h1 class="emp-page-title" id="pageTitle">Dashboard</h1>
+            <div class="emp-topbar-right">
+                <div class="live-badge">
+                    <span class="live-dot"></span>
+                    <span>Live data</span>
+                </div>
+                <button class="refresh-btn" id="refreshBtn" title="Refresh analytics">
+                    <span class="material-icons">refresh</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Dashboard panel -->
+        <div id="panel-dashboard" class="panel active">
+            <div class="stat-cards" id="statCards">
+                <!-- filled by JS -->
+            </div>
+
+            <div class="dashboard-grid">
+                <div class="dash-card" id="topTermsCard">
+                    <div class="dash-card-header">
+                        <span class="material-icons">trending_up</span>
+                        <h3>Top Customer Search Terms</h3>
+                    </div>
+                    <div class="term-list" id="topTermsList"></div>
+                </div>
+
+                <div class="dash-card" id="recentMsgsCard">
+                    <div class="dash-card-header">
+                        <span class="material-icons">chat_bubble</span>
+                        <h3>Recent Customer Messages</h3>
+                    </div>
+                    <div class="msg-list" id="recentMsgsList"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products panel -->
+        <div id="panel-products" class="panel">
+            <div class="panel-toolbar">
+                <p class="panel-desc">AI-generated product catalog. Attributes were proposed by the AI based on your business type.</p>
+            </div>
+            <div id="product-table-wrap" class="product-table-wrap">
+                <table class="product-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Category</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th>Qty</th>
+                            <th>Attributes</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productTableBody"></tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Analytics panel -->
+        <div id="panel-analytics" class="panel">
+            <div class="analytics-grid" id="analyticsGrid">
+                <!-- filled by JS -->
+            </div>
+        </div>
+
+        <!-- Customer requests panel -->
+        <div id="panel-requests" class="panel">
+            <div class="dash-card full-width">
+                <div class="dash-card-header">
+                    <span class="material-icons">report_problem</span>
+                    <h3>Unresolved Customer Requests</h3>
+                    <span class="badge-info">Items asked for but not in catalog</span>
+                </div>
+                <div id="unresolvedList" class="unresolved-list"></div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Employee AI Chatbot -->
+    <div class="emp-chat-panel" id="empChatPanel">
+        <div class="emp-chat-header">
+            <div class="emp-chat-avatar">
+                <span class="material-icons">psychology</span>
+            </div>
+            <div>
+                <div class="emp-chat-title">Business AI Assistant</div>
+                <div class="emp-chat-sub">Employee mode · Llama 3.3</div>
+            </div>
+            <button class="emp-chat-toggle" id="empChatToggle" title="Collapse/expand">
+                <span class="material-icons">chevron_right</span>
+            </button>
+        </div>
+
+        <div id="empChatNoKey" class="emp-no-key" style="display:none">
+            <span class="material-icons">key_off</span>
+            <p>No API key. Return to the <a href="index.html">setup page</a>.</p>
+        </div>
+
+        <div id="empChatMessages" class="emp-chat-messages"></div>
+
+        <div class="emp-chat-input-area">
+            <textarea id="empChatInput" class="emp-chat-input" placeholder="Ask about products, trends, insights…" rows="1"></textarea>
+            <button id="empSendBtn" class="emp-send-btn">
+                <span class="material-icons">send</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="shared-memory.js"></script>
+    <script src="products.js"></script>
+    <script src="employee.js"></script>
+</body>
+</html>

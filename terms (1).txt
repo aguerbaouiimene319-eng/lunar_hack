@@ -1,0 +1,191 @@
+TERMS OF SERVICE
+Last Updated: 12/04/2026
+These Terms of Service (“Terms”) constitute a legally binding agreement between you (“User,” “you,” or “your”) and HIDE (“Company,” “we,” “us,” or “our”) governing your access to and use of any services, platforms, products, content, features, applications, or websites operated by HIDE (collectively, the “Services”).
+By accessing or using the Services in any manner, including but not limited to visiting, browsing, registering an account, purchasing products, or interacting with content, you acknowledge that you have read, understood, and agree to be bound by these Terms and any policies referenced herein. If you do not agree, you must immediately discontinue use of the Services.
+
+1. ELIGIBILITY AND AUTHORITY
+You represent and warrant that:
+You are at least the age of legal majority in your jurisdiction, or you have obtained valid parental or guardian consent;
+You possess the legal authority to enter into binding agreements;
+Your use of the Services does not violate any applicable law, regulation, or contractual obligation.
+If you are using the Services on behalf of an entity, you further represent that you are authorized to bind that entity to these Terms.
+
+2. SCOPE OF SERVICES
+HIDE provides a flexible and evolving platform that may include, without limitation:
+Digital tools, platforms, or software;
+Physical or digital goods;
+Subscription services;
+Communication tools;
+User-generated content systems;
+APIs, integrations, or third-party connections.
+We reserve the right to modify, expand, limit, suspend, or discontinue any aspect of the Services at any time, with or without notice, and without liability.
+
+3. ACCOUNT REGISTRATION AND SECURITY
+To access certain features, you may be required to create an account. You agree to:
+Provide accurate, current, and complete information;
+Maintain and promptly update your information;
+Keep your login credentials secure and confidential.
+You are solely responsible for all activities that occur under your account. HIDE shall not be liable for any loss or damage arising from unauthorized use of your account.
+We reserve the right to suspend or terminate accounts that:
+Contain false or misleading information;
+Violate these Terms;
+Pose a security or legal risk.
+
+4. ACCEPTABLE USE POLICY
+You agree not to use the Services to:
+Violate any law, regulation, or legal right;
+Engage in fraudulent, deceptive, or misleading conduct;
+Transmit harmful code, malware, or disruptive technologies;
+Interfere with the operation or security of the Services;
+Harass, abuse, threaten, or harm others;
+Infringe upon intellectual property rights;
+Collect or harvest data without authorization.
+HIDE reserves the right to investigate violations and take appropriate legal action, including reporting to authorities.
+
+5. USER CONTENT AND SUBMISSIONS
+You may submit, upload, or share content (“User Content”) through the Services. By doing so, you grant HIDE a worldwide, non-exclusive, royalty-free, transferable license to:
+Use, reproduce, distribute, display, and modify such content;
+Operate, improve, and promote the Services.
+You represent and warrant that:
+You own or have rights to the content;
+The content does not violate any laws or third-party rights.
+We reserve the right, but not the obligation, to review, remove, or restrict User Content at our sole discretion.
+
+6. INTELLECTUAL PROPERTY RIGHTS
+All content, features, functionality, trademarks, logos, and materials provided by HIDE are owned by or licensed to the Company and are protected under applicable intellectual property laws.
+Except as expressly permitted:
+You may not copy, reproduce, distribute, or create derivative works;
+You may not reverse engineer, decompile, or attempt to extract source code.
+A limited, revocable, non-exclusive license is granted solely for personal or internal business use.
+
+7. PAYMENTS AND FINANCIAL TERMS
+Where Services are offered for a fee:
+All prices are listed in applicable currency and may change without notice;
+You agree to provide valid payment information;
+You authorize HIDE or its third-party processors to charge your payment method.
+Failure to complete payment may result in suspension or termination of Services.
+
+8. SUBSCRIPTIONS AND RENEWALS
+Subscription-based Services may:
+Renew automatically unless canceled;
+Be billed on a recurring basis;
+Require advance notice for cancellation.
+Unless otherwise stated, all subscription fees are non-refundable.
+
+9. REFUNDS AND RETURNS
+Except where required by law or explicitly stated:
+All purchases are final;
+Refunds are granted at HIDE’s sole discretion;
+Conditions may apply to returns of physical goods.
+
+10. THIRD-PARTY SERVICES AND LINKS
+The Services may include links or integrations with third-party services. HIDE does not:
+Control or endorse such services;
+Assume responsibility for third-party content, policies, or practices.
+Your use of third-party services is at your own risk.
+
+11. PRIVACY AND DATA USE
+Your use of the Services is subject to our Privacy Policy. By using the Services, you consent to:
+Collection and processing of data;
+Storage and transfer of information as necessary to operate the Services.
+
+12. DISCLAIMERS
+THE SERVICES ARE PROVIDED “AS IS” AND “AS AVAILABLE” WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS OR IMPLIED.
+HIDE DISCLAIMS:
+MERCHANTABILITY;
+FITNESS FOR A PARTICULAR PURPOSE;
+NON-INFRINGEMENT;
+ERROR-FREE OR UNINTERRUPTED OPERATION.
+
+13. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW:
+HIDE SHALL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES;
+TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT PAID BY YOU IN THE PRIOR 12 MONTHS.
+
+14. INDEMNIFICATION
+You agree to defend, indemnify, and hold harmless HIDE from any claims, damages, or expenses arising from:
+Your use of the Services;
+Your violation of these Terms;
+Your infringement of any rights.
+
+15. TERMINATION
+We may suspend or terminate your access at any time for:
+Violations of these Terms;
+Legal obligations;
+Operational reasons.
+Upon termination:
+Your rights to use the Services cease immediately;
+Certain provisions survive termination.
+
+16. GOVERNING LAW AND JURISDICTION
+These Terms shall be governed by applicable laws. Any disputes shall be resolved in competent courts or through alternative dispute mechanisms as determined by HIDE.
+
+17. DISPUTE RESOLUTION
+You agree to attempt to resolve disputes through:
+Informal negotiation;
+Mediation or arbitration where applicable.
+You waive participation in class-action lawsuits where permitted.
+
+18. FORCE MAJEURE
+HIDE shall not be liable for failure or delay due to events beyond reasonable control, including but not limited to:
+Natural disasters;
+War;
+Cyberattacks;
+Infrastructure failures.
+
+19. ELECTRONIC COMMUNICATIONS
+You consent to receive communications electronically, including:
+Notices;
+Agreements;
+Disclosures.
+
+20. FEEDBACK AND SUGGESTIONS
+Any feedback you provide may be used without restriction or compensation.
+
+21. EXPORT CONTROL
+You agree to comply with all applicable export and trade laws.
+
+22. ASSIGNMENT
+You may not assign your rights without consent. HIDE may assign its rights freely.
+
+23. SEVERABILITY
+If any provision is deemed invalid, the remainder shall remain in effect.
+
+24. WAIVER
+Failure to enforce any right shall not constitute a waiver.
+
+25. ENTIRE AGREEMENT
+These Terms constitute the entire agreement between you and HIDE.
+
+26. BETA SERVICES
+Beta features are provided without guarantees and may be discontinued at any time.
+
+27. SERVICE LEVELS (OPTIONAL)
+HIDE may offer uptime targets or service commitments but does not guarantee uninterrupted availability unless explicitly stated.
+
+28. DATA RETENTION
+We may retain data for as long as necessary to:
+Provide Services;
+Comply with legal obligations;
+Resolve disputes.
+
+29. SECURITY
+While we implement reasonable safeguards, no system is completely secure. You acknowledge inherent risks in using online services.
+
+30. CONTACT INFORMATION
+HIDE
+[Insert Address]
+[Insert Email]
+[Insert Phone Number]
+
+31. ADDITIONAL TERMS (EXPANDABLE)
+Depending on your business model, you may incorporate:
+Marketplace rules
+Vendor agreements
+Shipping and logistics policies
+API usage terms
+Compliance with industry-specific regulations
+
+This document is a generalized prototype intended for broad applicability. It does not constitute legal advice and should be reviewed by a qualified legal professional before use.
+
+
