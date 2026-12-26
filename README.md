@@ -49,19 +49,11 @@ flowchart LR
 
 | Layer | Technology |
 |---|---|
-| Frontend | [e.g. React] |
-| Backend | [e.g. FastAPI] |
-| Database | [e.g. PostgreSQL] |
-| LLM | [provider and model] |
-| Image generation | [provider and model] |
-| Automation | [e.g. n8n] |
+| Frontend | html, css, js  |
+| Backend | js |
 
 ## Getting Started
 
-### Prerequisites
-- [Runtime and version, e.g. Python or Node.js]
-- [Database]
-- API key for [LLM provider]
 
 ### Installation
 
@@ -80,7 +72,6 @@ LLM_API_KEY=your_key_here
 DATABASE_URL=your_database_url
 ```
 
-Never commit your `.env` file.
 
 ### Run
 
@@ -89,7 +80,7 @@ Never commit your `.env` file.
 [command to start the frontend]
 ```
 
-Then open `http://localhost:[port]`.
+Then open `http://localhost:3000`.
 
 ## Project Structure
 
@@ -104,11 +95,3 @@ Then open `http://localhost:[port]`.
 ```
 
 
-
-## Team
-
-| Name | Role | GitHub |
-|---|---|---|
-| [Name] | [Role] | [@username](https://github.com/username) |
-
-**Team name:** [Team name]
